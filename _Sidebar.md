@@ -1,4 +1,3 @@
-```markdown
 # ccgame Wiki
 
 - [Home](Home)
@@ -10,4 +9,3 @@
 - [Pygame Basics](Pygame-Basics-for-This-Project)
 - [Tutorials and References](Tutorials-and-References)
 - [Future Ideas](Future-Ideas)
-```
