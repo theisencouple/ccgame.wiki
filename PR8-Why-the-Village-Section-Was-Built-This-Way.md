@@ -1077,50 +1077,6 @@ starting_section.find(village)
 Good code should help the next person understand your thinking.
 
 ---
-
-## 12. Discussion Questions for the Group
-
-1. Why is `Village` both an `Area` and `Enterable`?
-2. Why is `VillageGate` both an `Area` and `Exitable`?
-3. What would happen if every new location required a new `elif` in `character.py`?
-4. Why is `find(village)` safer than `Coordinates(15, 15)`?
-5. What is the difference between a circular map connection and a circular Python import?
-6. Where would you put the code for entering a blacksmith shop?
-7. What new section would you add next: cave, house, castle, or dungeon?
-
----
-
-## 13. Challenge Activity
-
-Ask students to design a new section using the same pattern.
-
-Example: a cave section.
-
-They should decide:
-
-1. What tile on the world map enters the cave?
-2. What tile inside the cave exits back out?
-3. What new area classes are needed?
-4. What should the grid look like?
-5. What should the `travel_to` connections be?
-
-Example answer:
-
-```python
-cave_entrance.travel_to = (cave_section, cave_exit)
-cave_exit.travel_to = (starting_section, cave_entrance)
-```
-
-Then ask:
-
-> Did we need to change `Character.handle_key()` to support this new cave?
-
-The goal answer is:
-
-> No. That is the point of the design.
-
----
-
 ## Final Summary
 
 This PR adds a village section, but the real lesson is about software design.
