@@ -901,7 +901,7 @@ This keeps the connection clear and easier to debug.
 
 ### Student-friendly rule
 
-A good way to explain this to 7th graders:
+A good way to explain this:
 
 > It is okay for two rooms to have doors to each other. But it is confusing if both rooms are trying to build each other at the same time.
 
