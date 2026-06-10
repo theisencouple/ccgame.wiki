@@ -10,5 +10,3 @@
 - [Tutorials and References](Tutorials-and-References)
 - [Future Ideas](Future-Ideas)
 - [PR8](PR8-Why-the-Village-Section-Was-Built-This-Way)
-- Lessons
-  - [File Manipulation](Lesson-‐-File-manipulation)
